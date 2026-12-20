@@ -89,7 +89,7 @@
   "dependencies": {
     "commander": "^10.0.0",
     "reflect-metadata": ">=0.1.13 <1.0.0",
-    "sqlite3": "^5.1.4",
+    "sqlite3": "^6.0.1",
     "tsyringe": "^4.7.0"
   }
 }
